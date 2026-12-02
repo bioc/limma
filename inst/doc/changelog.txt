@@ -1,3 +1,20 @@
+02 Dec 2026: limma 4.1.1
+
+- Bug fix to fitFDistUnequalDF1() when a trend with a customized
+  'span' is set and 'robust=TRUE' and outliers are detected. In that
+  case, the customized 'span' was being forgotten when the robustified
+  fit was done.
+
+- fitFDistUnequalDF1() with 'robust=TRUE' now recomputes the
+  probability that each value is an outlier after the robustified fit
+  is done. This further isolates the outliers and has the effect of
+  reducing further 'df2.outlier' and the 'df2.shrunk' values for the
+  outliers. The new behavior is consistent with the analogous
+  calculations in fitFDistRobustly().
+
+24 Nov 2026: limma 4.1.0 (Bioconductor 3.25 Devel Branch)
+24 Nov 2026: limma 4.0.0 (Bioconductor 3.24 Release Branch)
+
 01 Nov 2026: limma 3.99.4
 
 - voom() now treats offsets in the same way as voomLmFit() and

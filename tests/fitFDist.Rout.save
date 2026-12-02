@@ -1,0 +1,67 @@
+
+R version 4.6.2 (2026-10-29 ucrt) -- "Diversified Portfolio"
+Copyright (C) 2026 The R Foundation for Statistical Computing
+Platform: x86_64-w64-mingw32/x64
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> library(limma)
+> options(warnPartialMatchArgs=TRUE,warnPartialMatchAttr=TRUE,warnPartialMatchDollar=TRUE,width=120)
+> 
+> set.seed(20261202)
+> n <- 20
+> df1 <- 2
+> s2 <- rchisq(20,df=5)
+> s2[n] <- 10000
+> x <- 1:n
+> fitFDistRobustly(s2,df1=df1)
+$scale
+[1] 8.330633
+
+$df2
+[1] Inf
+
+$tail.p.value
+ [1] 0.5503733 0.4722763 0.5660374 0.5797304 0.5490662 0.2237960 0.6793860 0.7743963 0.3405430 0.4890226 0.5590172
+[12] 0.7370107 0.7667105 0.6733496 0.5310902 0.3373832 0.6821934 0.4188159 0.6737227 0.0000000
+
+$df2.shrunk
+ [1] Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf Inf   0
+
+> fitFDistUnequalDF1(s2,df1=df1,robust=TRUE)
+$scale
+[1] 7.679671
+
+$df2
+[1] 11.63409
+
+$df2.outlier
+[1] 0.150233
+
+$df2.shrunk
+ [1] 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086
+[12] 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086 11.634086  0.150233
+
+> fitFDistUnequalDF1(s2,df1=df1,covariate=x,robust=TRUE,span=0.2)
+$scale
+ [1]    9.410966    9.632881    9.026286    8.414069   11.248383   11.598417    7.507181    6.445079    9.416102
+[10]   11.245588    7.611358    5.233303    4.595505    5.989736    9.579749   10.239999    9.681739    8.137534
+[19]   72.986547 6199.914679
+
+$df2
+[1] 8134.845
+
+> 
+> proc.time()
+   user  system elapsed 
+   0.18    0.07    0.28 
