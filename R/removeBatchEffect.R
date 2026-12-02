@@ -6,7 +6,7 @@
 removeBatchEffect <- function(x,batch=NULL,batch2=NULL,covariates=NULL,design=NULL,group=NULL,...)
 #  Remove batch effects from matrix of expression data
 #  Gordon Smyth and Carolyn de Graaf
-#  Created 1 Aug 2008. Last revised 7 May 2025.
+#  Created 1 Aug 2008. Last revised 2 Dec 2026.
 {
 #	Covariates to remove (batch effects)
 	if(is.null(batch) && is.null(batch2) && is.null(covariates)) return(as.matrix(x))
@@ -39,11 +39,11 @@ removeBatchEffect <- function(x,batch=NULL,batch2=NULL,covariates=NULL,design=NU
 	}
 
 #	Fit combined linear model
-	x <- as.matrix(x)
+#	x <- as.matrix(x)
 	fit <- lmFit(x,cbind(design,X.batch),...)
 
 #	Subtract batch effects adjusted for experimental conditions
 	beta <- fit$coefficients[,-(1:ncol(design)),drop=FALSE]
 	beta[is.na(beta)] <- 0
-	x - beta %*% t(X.batch)
+	as.matrix(x) - beta %*% t(X.batch)
 }

@@ -1,3 +1,9 @@
+02 Dec 2026: limma 4.1.2
+
+- Bug fix to removeBatchEffect() when 'x' is a data object containing
+  weights as well as log2-expression values. In that case, the weights
+  were being ignored when computing the batch corrections.
+
 02 Dec 2026: limma 4.1.1
 
 - Bug fix to fitFDistUnequalDF1() when a trend with a customized

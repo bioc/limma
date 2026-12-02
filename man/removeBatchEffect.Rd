@@ -9,7 +9,7 @@ removeBatchEffect(x, batch = NULL, batch2 = NULL, covariates = NULL,
                   design = NULL, group = NULL, \dots)
 }
 \arguments{
-  \item{x}{numeric matrix, or any data object that can be processed by \code{\link{getEAWP}} containing log-expression values for a series of samples.
+  \item{x}{numeric matrix, or any data object that can be input to \code{lmFit}, containing log-expression values for a series of samples.
   Rows correspond to probes and columns to samples.}
   \item{batch}{factor or vector indicating batches.}
   \item{batch2}{factor or vector indicating a second series of batches.}
