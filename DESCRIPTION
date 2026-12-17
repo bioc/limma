@@ -1,6 +1,6 @@
 Package: limma
-Version: 4.1.4
-Date: 2026-12-11
+Version: 4.1.5
+Date: 2026-12-17
 Title: Linear Models for Microarray and Omics Data
 Description: Data analysis, linear models and differential expression for omics data.
 Authors@R: c(person(given = "Gordon",
