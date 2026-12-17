@@ -5,9 +5,9 @@
 \description{
 This page gives an overview of the LIMMA functions available for microarray quality assessment and diagnostic plots.
 
-This package provides an \code{\link[limma:anova-method]{anova}} method which is designed for assessing the quality of an array series or of a normalization method.
+This package provides an \code{\link[=anova.MAList]{anova}} method which is designed for assessing the quality of a two-color array series or of a normalization method for two-color arrays.
 It is not designed to assess differential expression of individual genes.
-\code{\link[limma:anova-method]{anova}} uses utility functions \code{\link{bwss}} and \code{\link{bwss.matrix}}.
+\code{\link[=anova.MAList]{anova}} uses utility functions \code{\link{bwss}} and \code{\link{bwss.matrix}}.
 
 The function \code{\link{arrayWeights}} estimates the empirical reliability of each array following a linear model fit.
 

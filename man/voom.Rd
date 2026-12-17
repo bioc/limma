@@ -130,7 +130,7 @@ Such quantities prevent \code{voom} from inferring the correct library sizes and
 }
 
 \value{
-An \code{\link[limma:EList]{EList}} object with the following components:
+An \code{\link[=EList-class]{EList}} object with the following components:
 \item{E}{numeric matrix of normalized expression values on the log2 scale}
 \item{weights}{numeric matrix of inverse variance weights}
 \item{design}{design matrix}

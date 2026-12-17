@@ -11,7 +11,7 @@ Merge two microarray data sets represented by RGLists in possibly irregular orde
 \method{merge}{RGList}(x,y,\dots)
 }
 \arguments{
-  \item{x}{data object of class \code{\link[limma:rglist]{RGList}}, \code{\link[limma:malist]{MAList}}, \code{\link[limma:EList]{EList}} or \code{\link[limma:EList]{EListRaw}}.}
+  \item{x}{data object of class \code{\link[=RGList-class]{RGList}}, \code{\link[=MAList-class]{MAList}}, \code{\link[=EList-class]{EList}} or \code{\link[=EList-class]{EListRaw}}.}
   \item{y}{data object of same class as \code{x}, corresponding to the same genes as for \code{x}, possibly in a different order, but with different arrays.}
   \item{\dots}{other arguments are accepted but not used at present}
 }

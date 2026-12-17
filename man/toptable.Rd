@@ -72,7 +72,7 @@ If \code{coef} has a single value, then the moderated t-statistics and p-values 
 If \code{coef} takes two or more values, the moderated F-statistics for that set of coefficients or contrasts are used.
 If \code{coef} is left \code{NULL}, then all the coefficients or contrasts in the fitted model are used, except that any coefficient named \code{(Intercept)} will be removed.
 
-The p-values for the coefficient/contrast of interest are adjusted for multiple testing by a call to \code{\link[stats]{p.adjust}}.
+The p-values for the coefficient/contrast of interest are adjusted for multiple testing by a call to \code{\link{p.adjust}}.
 The \code{"BH"} method, which controls the expected false discovery rate (FDR) below the specified value, is the default adjustment method because it is the most likely to be appropriate for microarray studies.
 Note that the adjusted p-values from this method are bounds on the FDR rather than p-values in the usual sense.
 Because they relate to FDRs rather than rejection probabilities, they are sometimes called q-values.
@@ -111,7 +111,7 @@ Resorting the table by log-fold-change can increase the false discovery rate abo
 
 \seealso{
 An overview of linear model and testing functions is given in \link{06.LinearModels}.
-See also \code{\link[stats]{p.adjust}} in the \code{stats} package.
+See also \code{\link{p.adjust}} in the \code{stats} package.
 }
 
 \author{Gordon Smyth}

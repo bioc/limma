@@ -16,7 +16,7 @@ See the LIMMA User's Guide for several case studies.
 
 The main function for model fitting is \code{\link{lmFit}}.
 This is the recommended interface for most users.
-\code{lmFit} produces a fitted model object of class \code{\link[limma:marraylm]{MArrayLM}} containing coefficients, standard errors and residual standard errors for each gene.
+\code{lmFit} produces a fitted model object of class \code{\link[=MArrayLM-class]{MArrayLM}} containing coefficients, standard errors and residual standard errors for each gene.
 \code{lmFit} calls one of the following three functions to do the actual computations:
 
 \describe{
@@ -40,7 +40,7 @@ All the functions which fit linear models use \code{\link{getEAWP}} to extract d
 The design matrix is essentially an indicator matrix which specifies which target RNA samples were applied to each channel on each array.
 There is considerable freedom in choosing the design matrix - there is always more than one choice which is correct provided it is interpreted correctly.
 
-Design matrices for Affymetrix or single-color arrays can be created using the function \code{\link[stats]{model.matrix}} which is part of the R base package.
+Design matrices for Affymetrix or single-color arrays can be created using the function \code{\link{model.matrix}} which is part of the R base package.
 The function \code{\link{modelMatrix}} is provided to assist with creation of an appropriate design matrix for two-color microarray experiments.
 For direct two-color designs, without a common reference, the design matrix often needs to be created by hand.
 }

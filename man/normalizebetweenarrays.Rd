@@ -14,8 +14,8 @@ normalizeBetweenSamples(object, method="quantile", cyclic.method="fast", \dots)
 
 \arguments{
   \item{object}{
-    For \code{normalizeBetweenArrays}, a numeric \code{matrix}, \code{\link[limma:EList]{EListRaw}}, \code{\link[limma:rglist]{RGList}} or \code{\link[limma:malist]{MAList}} object containing un-normalized expression data.
-    For \code{normalizeBetweenSamples}, a numeric \code{matrix} or \code{\link[limma:EList]{EList}} object containing log-transformed un-normalized expression data.
+    For \code{normalizeBetweenArrays}, a numeric \code{matrix}, \code{\link[=EList-class]{EListRaw}}, \code{\link[=RGList-class]{RGList}} or \code{\link[=MAList-class]{MAList}} object containing un-normalized expression data.
+    For \code{normalizeBetweenSamples}, a numeric \code{matrix} or \code{\link[=EList-class]{EList}} object containing log-transformed un-normalized expression data.
     If a matrix, then it is assumed to contain log-transformed single-channel data.
   }
   \item{method}{character string specifying the normalization method to be used.
@@ -71,7 +71,7 @@ Instead of transforming an \code{EListRaw} object to an \code{EList}, it directl
 \value{
 If \code{object} is a matrix then \code{normalizeBetweenArrays} produces a matrix of the same size.
 If \code{object} is an \code{EListRaw} object, then an \code{EList} object with expression values on the log2 scale is produced.
-For two-color data, \code{normalizeBetweenArrays} produces an \code{\link[limma:malist]{MAList}} object with M and A-values on the log2 scale.
+For two-color data, \code{normalizeBetweenArrays} produces an \code{\link[=MAList-class]{MAList}} object with M and A-values on the log2 scale.
 
 \code{normalizeBetweenSamples} returns a matrix or \code{EList}, depending on the class of \code{object}.
 If an \code{EList}, then the \code{E} log-expression matrix is normalized.
@@ -101,7 +101,7 @@ In: D. R. Goldstein (ed.), \emph{Science and Statistics: A Festschrift for Terry
   Note that vsn normalization, previously offered as a method of this function, is now performed by the \code{\link{normalizeVSN}} function.
 
   See also \code{maNormScale} in the marray package and
-  \code{\link[affy:normalize-methods]{normalize-methods}} in the affy package.
+  \code{\link[affy:normalize.methods]{normalize-methods}} in the affy package.
 }
 
 \examples{

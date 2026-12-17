@@ -3,31 +3,33 @@
 zscore <- function(q, distribution=NULL, ...) 
 #  Z-score equivalents for deviates from specified distribution
 #  Gordon Smyth
-#  13 Jun 2012
+#  13 Jun 2012. Last modified 16 Dec 2026.
 {
 	z <- q
 	n <- length(q)
 	pdist <- get(paste("p",as.character(distribution),sep=""))
 	pupper <- pdist(q,...,lower.tail=FALSE,log.p=TRUE)
-	plower <- pdist(q,...,lower.tail=TRUE,log.p=TRUE)
-	up <- pupper<plower
-	if(any(up)) z[up] <- qnorm(pupper[up],lower.tail=FALSE,log.p=TRUE)
-	if(any(!up)) z[!up] <- qnorm(plower[!up],lower.tail=TRUE,log.p=TRUE)
+	plower <- pdist(q,...,lower.tail=TRUE ,log.p=TRUE)
+	up <- which(pupper < plower)
+	dn <- which(pupper >= plower)
+	if(length(up)) z[up] <- qnorm(pupper[up],lower.tail=FALSE,log.p=TRUE)
+	if(length(dn)) z[dn] <- qnorm(plower[dn],lower.tail=TRUE ,log.p=TRUE)
 	z
 }
 
 zscoreGamma <- function(q, shape, rate = 1, scale = 1/rate) 
 #  Z-score equivalents for gamma deviates
 #  Gordon Smyth
-#  1 Oct 2003. Last modified 9 Jun 2020.
+#  1 Oct 2003. Last modified 16 Dec 2026.
 {
 	z <- q
 	n <- length(q)
 	shape <- rep_len(shape,length.out=n)
 	scale <- rep_len(scale,length.out=n)
-	up <- (q > shape*scale)
-	if(any(up)) z[up] <- qnorm(pgamma(q[up],shape=shape[up],scale=scale[up],lower.tail=FALSE,log.p=TRUE),lower.tail=FALSE,log.p=TRUE)
-	if(any(!up)) z[!up] <- qnorm(pgamma(q[!up],shape=shape[!up],scale=scale[!up],lower.tail=TRUE,log.p=TRUE),lower.tail=TRUE,log.p=TRUE)
+	up <- which(q > shape*scale)
+	dn <- which(q <= shape*scale)
+	if(length(up)) z[up] <- qnorm(pgamma(q[up],shape=shape[up],scale=scale[up],lower.tail=FALSE,log.p=TRUE),lower.tail=FALSE,log.p=TRUE)
+	if(length(dn)) z[dn] <- qnorm(pgamma(q[dn],shape=shape[dn],scale=scale[dn],lower.tail=TRUE ,log.p=TRUE),lower.tail=TRUE ,log.p=TRUE)
 	z
 }
 

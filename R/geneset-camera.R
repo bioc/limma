@@ -24,7 +24,7 @@ camera <- function(y,...) UseMethod("camera")
 camera.default <- function(y,index,design=NULL,contrast=ncol(design),weights=NULL,use.ranks=FALSE,allow.neg.cor=FALSE,inter.gene.cor=0.01,trend.var=FALSE,sort=TRUE,directional=TRUE,...)
 #	Competitive gene set test allowing for correlation between genes
 #	Gordon Smyth and Di Wu
-#	Created 2007. Last modified 5 Oct 2026.
+#	Created 2007. Last modified 10 Dec 2026.
 {
 #	Issue warning if extra arguments found
 	dots <- names(list(...))
@@ -147,8 +147,11 @@ camera.default <- function(y,index,design=NULL,contrast=ncol(design),weights=NUL
 	sv <- squeezeVar(sigma2,df=df.residual,covariate=A)
 	modt <- unscaledt / sqrt(sv$var.post)
 	if(use.ranks) {
-		Stat <- modt
-		if(!directional) Stat <- abs(Stat)
+		if(directional) {
+			Stat <- rank(modt)
+		} else {
+			Stat <- rank(abs(modt))
+		}
 	} else {
 		df.total <- min(df.residual+sv$df.prior, G*df.residual)
 		Stat <- zscoreT(modt, df=df.total, approx=TRUE, method="hill")
@@ -198,6 +201,7 @@ camera.default <- function(y,index,design=NULL,contrast=ncol(design),weights=NUL
 			}
 			tab[i,1] <- m
 			tab[i,2] <- correlation
+			if(!allow.neg.cor) correlation <- max(correlation,0)
 			if(m) {
 				x <- rep_len(0,G)
 				x[iset] <- iw
@@ -205,8 +209,8 @@ camera.default <- function(y,index,design=NULL,contrast=ncol(design),weights=NUL
 				fit <- lm.fit(Z[,1:2],Z[,3])
 				s2 <- mean(fit$effects[3:G]^2)
 				t.stat <- sign(fit$qr$qr[2,2])*fit$effects[2]/sqrt(s2)
-				tab[i,3] <- pt(t.stat,df=G-2L)
-				tab[i,4] <- pt(t.stat,df=G-2L,lower.tail=FALSE)
+				tab[i,3] <- pt(t.stat,df=df.camera,lower.tail=TRUE)
+				tab[i,4] <- pt(t.stat,df=df.camera,lower.tail=FALSE)
 			} else {
 				tab[i,3] <- 1
 				tab[i,4] <- 1

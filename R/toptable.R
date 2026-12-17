@@ -152,7 +152,7 @@ topTable <- function(fit,coef=NULL,number=10,genelist=fit$genes,adjust.method="B
 .topTableT <- function(fit,coef=1,number=10,genelist=NULL,A=NULL,eb=NULL,adjust.method="BH",sort.by="B",resort.by=NULL,p.value=1,lfc=0,confint=FALSE,...)
 #	Summary table of top genes for a single coefficient
 #	Gordon Smyth
-#	Created 21 Nov 2002. Was called toptable() until 1 Feb 2018. Last revised 30 Jul 2025.
+#	Created 21 Nov 2002. Was called toptable() until 1 Feb 2018. Last revised 2 Dec 2026.
 {
 #	Check fit
 	fit$coefficients <- as.matrix(fit$coefficients)
@@ -191,11 +191,12 @@ topTable <- function(fit,coef=NULL,number=10,genelist=fit$genes,adjust.method="B
 
 #	Check resort.by
 	if(!is.null(resort.by)) {
-		resort.by <- match.arg(resort.by,c("logFC","M","A","Amean","AveExpr","P","p","T","t","B"))
+		resort.by <- match.arg(resort.by,c("logFC","M","A","Amean","AveExpr","P","p","T","t","B","none"))
 		if(resort.by=="M") resort.by <- "logFC"
 		if(resort.by=="A" || resort.by=="Amean") resort.by <- "AveExpr"
 		if(resort.by=="p") resort.by <- "P"
 		if(resort.by=="T") resort.by <- "t"
+		if(resort.by=="none") resort.by <- NULL
 	}
 
 #	Check A

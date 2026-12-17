@@ -56,8 +56,9 @@ The functions \code{\link{readSpotTypes}} and \code{\link{controlStatus}} assist
 
 \section{Manipulating Data Objects}{
 
-\code{\link[limma:cbind]{cbind}}, \code{\link[limma:cbind]{rbind}}, \code{\link[limma:merge]{merge}} allow different \code{RGList} or \code{MAList} objects to be combined.
-\code{cbind} combines data from different arrays assuming the layout of the arrays to be the same.
+\code{\link[=cbind.RGList]{cbind}}, \code{\link[=rbind.RGList]{rbind}}, \code{\link[=merge.RGList]{merge}} allow different \code{RGList}, \code{MAList} or \code{EList} objects to be combined.
+\code{cbind} combines data from different arrays, assuming the layout of the arrays to be the same.
+\code{rbind} combines data from different sets of probes, assuming the samples to be the same.
 \code{merge} can combine data even when the order of the probes on the arrays has changed.
 \code{merge} uses utility function \code{\link{makeUnique}}.
 }

@@ -105,8 +105,8 @@ Probe annotation information is read from the first file only.
 }
 
 \value{
-For one-color data, an \code{\link[limma:EList]{EListRaw}} object.
-For two-color data, an \code{\link[limma:rglist]{RGList}} object containing the components
+For one-color data, an \code{\link[=EList-class]{EListRaw}} object.
+For two-color data, an \code{\link[=RGList-class]{RGList}} object containing the components
   \item{R}{matrix containing the red channel foreground intensities for each spot for each array.}
   \item{Rb}{matrix containing the red channel background intensities for each spot for each array.}
   \item{G}{matrix containing the green channel foreground intensities for each spot for each array.}

@@ -84,7 +84,7 @@ It consists of a call to \code{voom}, followed by \code{arrayWeights}, and then 
 }
 
 \value{
-An \code{\link[limma:EList]{EList}} object similar to that from \code{\link{voom}},
+An \code{\link[=EList-class]{EList}} object similar to that from \code{\link{voom}},
 with an extra column, \code{sample.weights}, added to the \code{targets} data.frame, containing the vector of sample quality factors.
 The \code{weights} component combines the sample weights and the usual voom precision weights.
 }

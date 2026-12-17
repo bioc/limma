@@ -8,7 +8,7 @@ Estimate the within-block correlation associated with spots for spotted two colo
 intraspotCorrelation(object, design, trim=0.15)
 }
 \arguments{
-  \item{object}{an \code{\link[limma:malist]{MAList}} object or a list from which \code{M} and \code{A} values may be extracted}
+  \item{object}{an \code{\link[=MAList-class]{MAList}} object or a list from which \code{M} and \code{A} values may be extracted}
   \item{design}{a numeric matrix containing the design matrix for linear model in terms of the individual channels.
   The number of rows should be twice the number of arrays.
   The number of columns will determine the number of coefficients estimated for each gene.}
@@ -36,7 +36,7 @@ Smyth GK (2005). Individual channel analysis of two-colour microarray data.
 }
 
 \seealso{
-This function uses \code{\link[statmod:remlscor]{remlscore}} from the statmod package.
+This function uses \code{\link[statmod]{remlscore}} from the statmod package.
 
 An overview of methods for single channel analysis in limma is given by \link{07.SingleChannel}.
 }
@@ -49,4 +49,4 @@ boxplot(all.correlations)
 }
 }
 \author{Gordon Smyth}
-\keyword{multivariate}
+\concept{Two-color arrays}

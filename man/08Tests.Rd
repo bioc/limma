@@ -10,7 +10,7 @@ See \link{06.LinearModels} or \link{07.SingleChannel} for details.
 
 \section{Multiple testing across genes and contrasts}{
 The key function is \code{\link{decideTests}}.
-This function writes an object of class \code{\link[limma:TestResults]{TestResults}}, which is basically a matrix of \code{-1}, \code{0} or \code{1} elements, of the same dimension as \code{fit$coefficients}, indicating whether each coefficient is significantly different from zero.
+This function writes an object of class \code{\link[=TestResults-class]{TestResults}}, which is basically a matrix of \code{-1}, \code{0} or \code{1} elements, of the same dimension as \code{fit$coefficients}, indicating whether each coefficient is significantly different from zero.
 A number of different multiple testing strategies are provided.
 \code{decideTests} calls \code{\link{classifyTestsF}} to implement the nested F-test strategy.
 

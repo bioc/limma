@@ -6,14 +6,14 @@
 lmscFit(object, design, correlation)
 }
 \arguments{
-  \item{object}{an \code{\link[limma:malist]{MAList}} object or a list from which \code{M} and \code{A} values may be extracted}
+  \item{object}{an \code{\link[=MAList-class]{MAList}} object or a list from which \code{M} and \code{A} values may be extracted}
   \item{design}{a numeric matrix containing the design matrix for linear model in terms of the individual channels.
   The number of rows should be twice the number of arrays.
   The number of columns will determine the number of coefficients estimated for each gene.}
   \item{correlation}{numeric value giving the intra-spot correlation}
 }
 \value{
-An object of class \code{\link[limma:marraylm]{MArrayLM}}
+An object of class \code{\link[=MArrayLM-class]{MArrayLM}}
 }
 \details{
 For two color arrays, the channels measured on the same set of arrays are correlated.
@@ -26,7 +26,7 @@ Missing values in \code{M} or \code{A} are not allowed.
 }
 \author{Gordon Smyth}
 \seealso{
-\code{\link[stats:lmfit]{lm.fit}}.
+\code{\link{lm.fit}}.
 
 An overview of methods for single channel analysis in limma is given by \link{07.SingleChannel}.
 }
