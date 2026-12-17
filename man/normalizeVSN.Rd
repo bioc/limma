@@ -14,7 +14,7 @@ normalizeVSN(x, \dots)
 }
 
 \arguments{
-  \item{x}{a numeric \code{matrix}, \code{EListRaw} or \code{\link[limma:rglist]{RGList}} object.}
+  \item{x}{a numeric \code{matrix}, \code{EListRaw} or \code{\link[=RGList-class]{RGList}} object.}
   \item{\dots}{other arguments are passed to \code{vsn}}
 }
 
@@ -32,7 +32,7 @@ This algorithm is therefore separate from the backgroundCorrection, normalizeWit
 The class of the output depends on the input.
 If \code{x} is a matrix, then the result is a matrix of the same size.
 If \code{x} is an \code{EListRaw} object, then an \code{EList} object with expression values on the log2 scale is produced.
-If \code{x} is an \code{RGList}, then an \code{\link[limma:malist]{MAList}} object with M and A-values on the log2 scale is produced.
+If \code{x} is an \code{RGList}, then an \code{\link[=MAList-class]{MAList}} object with M and A-values on the log2 scale is produced.
 }
 
 \author{Gordon Smyth}

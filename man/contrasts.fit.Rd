@@ -8,12 +8,12 @@ Given a linear model fit to microarray data, compute estimated coefficients and 
 contrasts.fit(fit, contrasts=NULL, coefficients=NULL)
 }
 \arguments{
-  \item{fit}{an \code{\link[limma:marraylm]{MArrayLM}} object or a list object produced by the function \code{lm.series} or equivalent. Must contain components \code{coefficients} and \code{stdev.unscaled}.}
+  \item{fit}{an \code{\link[=MArrayLM-class]{MArrayLM}} object or a list object produced by the function \code{lm.series} or equivalent. Must contain components \code{coefficients} and \code{stdev.unscaled}.}
   \item{contrasts}{numeric matrix with rows corresponding to coefficients in \code{fit} and columns containing contrasts. May be a vector if there is only one contrast. \code{NA}s are not allowed.}
   \item{coefficients}{vector indicating which coefficients are to be kept in the revised fit object. An alternative way to specify the \code{contrasts}.}
 }
 \value{
-  A list object of the same class as \code{fit}, usually \code{\link[limma:marraylm]{MArrayLM}}. This is a list with components
+  A list object of the same class as \code{fit}, usually \code{\link[=MArrayLM-class]{MArrayLM}}. This is a list with components
   \item{coefficients}{numeric matrix containing the estimated coefficients for each contrast for each probe.}
   \item{stdev.unscaled}{numeric matrix conformal with \code{coef} containing the unscaled standard deviations for the coefficient estimators.}
   \item{\code{cov.coefficients}}{numeric \code{matrix} giving the unscaled covariance matrix of the estimable coefficients.}

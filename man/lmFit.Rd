@@ -23,7 +23,7 @@ lmFit(object, design = NULL, ndups = NULL, spacing = NULL, block = NULL, correla
 }
 
 \value{
-An \code{\link[limma:marraylm]{MArrayLM}} object containing the result of the fits.
+An \code{\link[=MArrayLM-class]{MArrayLM}} object containing the result of the fits.
 
 The rownames of \code{object} are preserved in the fit object and can be retrieved by \code{rownames(fit)} where \code{fit} is output from \code{lmFit}.
 The column names of \code{design} are preserved as column names and can be retrieved by \code{colnames(fit)}.

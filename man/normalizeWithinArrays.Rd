@@ -15,7 +15,7 @@ RG.MA(object)
 }
 \arguments{
   \item{object}{object of class \code{list}, \code{RGList} or \code{MAList} containing red and green intensities constituting two-color microarray data.}
-  \item{layout}{list specifying the dimensions of the spot matrix and the grid matrix. For details see \code{\link[limma:PrintLayout]{PrintLayout-class}}.}
+  \item{layout}{list specifying the dimensions of the spot matrix and the grid matrix. For details see \code{\link[=PrintLayout-class]{PrintLayout-class}}.}
   \item{method}{character string specifying the normalization method.
   Choices are \code{"none"}, \code{"median"}, \code{"loess"}, \code{"printtiploess"}, \code{"composite"}, \code{"control"} and \code{"robustspline"}.
   A partial string sufficient to uniquely identify the choice is permitted.}
@@ -58,7 +58,7 @@ See that function for more documentation.
 If \code{weights} is instead a vector or a matrix with only one column, then the weights will be assumed to be the same for every array, i.e., the weights will be probe-specific rather than spot-specific.
 }
 \value{
-An object of class \code{\link[limma:malist]{MAList}}.
+An object of class \code{\link[=MAList-class]{MAList}}.
 Any components found in \code{object} will be preserved except for \code{R}, \code{G}, \code{Rb}, \code{Gb} and \code{other}.
 }
 

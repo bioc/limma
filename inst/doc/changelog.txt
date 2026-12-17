@@ -2,6 +2,8 @@
 
 - zscore() and zscoreGamma() now support NAs.
 
+- Fix old-style anchors in help page links.
+
 11 Dec 2026: limma 4.1.4
 
 - Three corrections to camera() with gene sets that are expression

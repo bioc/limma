@@ -23,7 +23,7 @@ printtipWeights(object, design = NULL, weights = NULL, method = "genebygene", la
  \item{weights}{optional numeric matrix containing prior weights for each spot.}
  \item{method}{character string specifying the estimating algorithm to be used. Choices
           are \code{"genebygene"} and \code{"reml"}.}
- \item{layout}{list specifying the dimensions of the spot matrix and the grid matrix. For details see \code{\link[limma:PrintLayout]{PrintLayout-class}}.}
+ \item{layout}{list specifying the dimensions of the spot matrix and the grid matrix. For details see \code{\link[=PrintLayout-class]{PrintLayout-class}}.}
  \item{maxiter}{maximum number of iterations allowed.}
  \item{tol}{convergence tolerance.}
  \item{trace}{logical variable. If true then output diagnostic information at each iteration of the \code{"reml"} algorithm.}

@@ -33,7 +33,7 @@ Parallel threads are used only when genewise native-code fits are required. Comp
 # See lmFit for examples
 }
 \seealso{
-\code{\link[stats:lmfit]{lm.fit}}.
+\code{\link{lm.fit}}.
 
 An overview of linear model functions in limma is given by \link{06.LinearModels}.
 }

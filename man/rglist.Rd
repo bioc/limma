@@ -24,16 +24,16 @@ Optional components include
   \code{other}\tab list containing other matrices, all of the same dimensions as \code{R} and \code{G}.\cr
   \code{genes}\tab data.frame containing probe information. Should have one row for each spot. May have any number of columns.\cr
   \code{targets}\tab data.frame containing information on the target RNA samples.  Rows correspond to arrays.  May have any number of columns. Usually includes columns \code{Cy3} and \code{Cy5} specifying which RNA was hybridized to each array.\cr
-  \code{printer}\tab list containing information on the process used to print the spots on the arrays.  See \link[limma:PrintLayout]{PrintLayout}.
+  \code{printer}\tab list containing information on the process used to print the spots on the arrays.  See \link[=PrintLayout-class]{PrintLayout}.
 }
 Valid \code{RGList} objects may contain other optional components, but all probe or array information should be contained in the above components.
 }
 
 \section{Methods}{
 This class inherits directly from class \code{list} so any operation appropriate for lists will work on objects of this class.
-In addition, \code{RGList} objects can be \link[limma:subsetting]{subsetted}, \link[limma:cbind]{combined} and \link[limma:merge]{merged}.
-\code{RGList} objects will return dimensions and hence functions such as \code{\link[limma:dim]{dim}}, \code{\link[base:nrow]{nrow}} and \code{\link[base:nrow]{ncol}} are defined. 
-\code{RGLists} also inherit a \code{\link[methods]{show}} method from the virtual class \code{\link[limma:LargeDataObject]{LargeDataObject}}, which means that \code{RGLists} will print in a compact way.
+In addition, \code{RGList} objects can be \link[=subsetting]{subsetted}, \link[=cbind.RGList]{combined} and \link[=merge.RGList]{merged}.
+\code{RGList} objects will return dimensions and hence functions such as \code{\link[=dim.RGList]{dim}}, \code{\link{nrow}} and \code{\link{ncol}} are defined. 
+\code{RGLists} also inherit a \code{\link[methods]{show}} method from the virtual class \code{\link[=LargeDataObject-class]{LargeDataObject}}, which means that \code{RGLists} will print in a compact way.
 
 \code{RGList} objects can be converted to \code{exprSet2} objects by \code{as(RG,"exprSet2")}.
 

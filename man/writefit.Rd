@@ -18,7 +18,7 @@ write.fit(fit, results = NULL, file, digits = NULL,
 \item{results}{object of class \code{TestResults}.}
 \item{file}{character string giving path name for the output file.}
 \item{digits}{integer indicating rounding precision for output values. If \code{NULL}, then no rounding is done.}
-\item{adjust}{character string specifying multiple-testing adjustment method for the t-statistic P-values, e.g., \code{"BH"}. See \code{\link[stats]{p.adjust}} for the available options. If \code{NULL} or \code{"none"} then the P-values are not adjusted.}
+\item{adjust}{character string specifying multiple-testing adjustment method for the t-statistic P-values, e.g., \code{"BH"}. See \code{\link{p.adjust}} for the available options. If \code{NULL} or \code{"none"} then the P-values are not adjusted.}
 \item{method}{character string, should the P-value adjustment be \code{"global"} or \code{"separate"} for each contrast. Ignored if \code{adjust = "none"}.}
 \item{F.adjust}{character string specifying adjustment method for the F-statistic P-values.}
 \item{quote}{logical value. If \code{TRUE}, any character or factor columns will be surrounded by double quotes.}

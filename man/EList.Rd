@@ -38,9 +38,9 @@ Valid \code{EList} or \code{EListRaw} objects may contain other optional compone
 
 \section{Methods}{
 These classes inherit directly from class \code{list} so any operation appropriate for lists will work on objects of this class.
-In addition, \code{EList} objects can be \link[limma:subsetting]{subsetted} and \link[limma:cbind]{combined}.
-\code{EList} objects will return dimensions and hence functions such as \code{\link[limma:dim]{dim}}, \code{\link[base:nrow]{nrow}} and \code{\link[base:nrow]{ncol}} are defined. 
-\code{EList}s also inherit a \code{\link[methods]{show}} method from the virtual class \code{\link[limma:LargeDataObject]{LargeDataObject}}, which means that \code{ELists} will print in a compact way.
+In addition, \code{EList} objects can be \link[=subsetting]{subsetted} and \link[=cbind.EList]{combined}.
+\code{EList} objects will return dimensions and hence functions such as \code{\link[=dim.EList]{dim}}, \code{\link{nrow}} and \code{\link{ncol}} are defined. 
+\code{EList}s also inherit a \code{\link[methods]{show}} method from the virtual class \code{\link[=LargeDataObject-class]{LargeDataObject}}, which means that \code{ELists} will print in a compact way.
 }
 
 \author{Gordon Smyth}
@@ -48,7 +48,7 @@ In addition, \code{EList} objects can be \link[limma:subsetting]{subsetted} and 
 \seealso{
   \link{02.Classes} gives an overview of all the classes defined by this package.
   
-  \code{\link[Biobase:class.ExpressionSet]{ExpressionSet}} is a more formal class in the Biobase package used for the same purpose.
+  \code{\linkS4class[Biobase]{ExpressionSet}} is a more formal class in the Biobase package used for the same purpose.
 }
 
 \examples{

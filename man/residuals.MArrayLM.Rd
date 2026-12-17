@@ -18,7 +18,7 @@ and returns them in a matrix.
   Numeric matrix of residuals.
 }
 \seealso{
-  \code{\link[stats]{residuals}}.
+  \code{\link{residuals}}.
 }
 \keyword{models}
 \keyword{regression}

@@ -12,7 +12,7 @@ backgroundCorrect.matrix(E, Eb=NULL, method="auto", offset=0, printer=NULL,
                   normexp.method="saddle", verbose=TRUE)
 }
 \arguments{
-  \item{RG}{a numeric matrix, \code{\link[limma:EList]{EListRaw}} or \code{\link[limma:rglist]{RGList}} object.}
+  \item{RG}{a numeric matrix, \code{\link[=EList-class]{EListRaw}} or \code{\link[=RGList-class]{RGList}} object.}
   \item{E}{numeric matrix containing foreground intensities.}
   \item{Eb}{numeric matrix containing background intensities.}
   \item{method}{character string specifying correction method.  Possible values are \code{"auto"}, \code{"none"}, \code{"subtract"}, \code{"half"}, \code{"minimum"}, \code{"movingmin"}, \code{"edwards"} or \code{"normexp"}.

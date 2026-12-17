@@ -30,7 +30,7 @@ The combined data object will preserve any additional components or attributes f
 For \code{rbind}, the matrices of expression data are rbinded while the target information, if any, is unchanged.
 }
 \value{
-An \code{\link[limma:rglist]{RGList}}, \code{\link[limma:malist]{MAList}}, \code{\link[limma:EList]{EList}} or \code{\link[limma:EList]{EListRaw}} object holding data from all the arrays and all genes from the individual objects.
+An \code{\link[=RGList-class]{RGList}}, \code{\link[=MAList-class]{MAList}}, \code{\link[=EList-class]{EList}} or \code{\link[=EList-class]{EListRaw}} object holding data from all the arrays and all genes from the individual objects.
 }
 \author{Gordon Smyth}
 \seealso{

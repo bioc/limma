@@ -31,7 +31,7 @@ This function is analogous to \code{qqnorm} for normal probability plots.
 In fact \code{qqt(y,df=Inf)} is identical to \code{qqnorm(y)} in all respects except the default title on the plot.
 }
 \author{Gordon Smyth}
-\seealso{\code{\link[stats]{qqnorm}}}
+\seealso{\code{\link{qqnorm}}}
 \examples{
 #  See also the lmFit examples
 
